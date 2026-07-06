@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: stg_myntra_products
+    description: "Camada staging com os produtos do Myntra, colunas renomeadas e tipadas."
+    columns:
+      - name: product_id
+        description: "ID único do produto."
+        tests:
+          - unique
+          - not_null
+      - name: product_name
+        description: "Nome do produto."
+        tests:
+          - not_null
+      - name: price
+        description: "Preço do produto em rúpias."
+        tests:
+          - not_null

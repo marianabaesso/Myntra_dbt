@@ -1,0 +1,10 @@
+version: 2
+
+sources: 
+  - name: sandbox_mbaesso
+    database: sandbox
+    schema: sandbox_mbaesso 
+    tables: 
+      - name: fashion_dataset
+        description: projeto-myntra
+
